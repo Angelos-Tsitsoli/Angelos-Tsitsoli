@@ -30,10 +30,10 @@ National and Kapodistrian University of AthensI
 ## 🛠️ Tech Stack
 
 ### Languages
-![My Skills](https://skillicons.dev/icons?i=java,js,python,html,css)
+![My Skills](https://skillicons.dev/icons?i=java,js,python,html,css,typescript)
 
 ### Frameworks & Libraries
-![My Skills](https://skillicons.dev/icons?i=react,spring)
+![My Skills](https://skillicons.dev/icons?i=react,spring,angular)
 
 ### Tools & Technologies
 ![My Skills](https://skillicons.dev/icons?i=docker,jenkins,git,github,linux,mysql,vscode)
