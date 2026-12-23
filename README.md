@@ -9,7 +9,7 @@ I enjoy building web applications, developing backend systems, working with data
 ## 💼 Professional Experience
 
 ### Software Engineer | Gloman S.A.
-*February 2025 – February 2026*
+*February 2025 – Today*
 
 - Developed frontend and backend features for SportFM's website and CMS using Java, JSP, JavaScript and MSSQL.
 - Worked on AI integration, Docker, Jenkins, GitHub Actions and CI/CD automation.
